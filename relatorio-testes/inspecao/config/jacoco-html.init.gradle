@@ -1,0 +1,8 @@
+// Turns on the JaCoCo HTML report without changing build.gradle.
+allprojects {
+    afterEvaluate {
+        tasks.withType(JacocoReport).configureEach {
+            reports { html.required = true }
+        }
+    }
+}

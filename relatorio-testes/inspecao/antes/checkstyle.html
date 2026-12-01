@@ -1,0 +1,3451 @@
+<html>
+    <head>
+        <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title>Checkstyle Violations</title>
+        <style type="text/css">
+                    body {
+                        background-color: #fff;
+                        color: #02303A;
+                    }
+
+                    a {
+                        color: #1DA2BD;
+                    }
+                    a.link {
+                        color: #02303A;
+                    }
+
+                    p {
+                        font-size: 1rem;
+                    }
+
+                    h1 a[name] {
+                        margin: 0;
+                        padding: 0;
+                    }
+
+                    tr:nth-child(even) {
+                        background: white;
+                    }
+
+                    th {
+                        font-weight:bold;
+                    }
+                    tr {
+                        background: #efefef;
+                    }
+                    table th, td, tr {
+                        font-size:100%;
+                        border: none;
+                        text-align: left;
+                        vertical-align: top;
+                    }
+                </style>
+    </head>
+    <body>
+        <p>
+            <a name="top">
+                <h1>Checkstyle Results</h1>
+            </a>
+        </p>
+        <hr align="left" width="95%" size="1">
+        <h2>Summary</h2>
+        <table class="summary" width="95%">
+            <tr>
+                <th>Total files checked</th><th>Total violations</th><th>Files with violations</th>
+            </tr>
+            <tr>
+                <td>135</td><td>683</td><td>81</td>
+            </tr>
+        </table>
+        <hr align="left" width="95%" size="1">
+        <div class="violations">
+            <h2>Violations</h2>
+            <p>
+                <table class="filelist" width="95%">
+                    <tr>
+                        <th>File</th><th>Total violations</th>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68141">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/HttpVerticle.java</a></td><td>67</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N70337">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramVerticle.java</a></td><td>58</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66941">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/ShareConfiguration.java</a></td><td>29</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69388">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SettingAutoRecords.java</a></td><td>26</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65916">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/DataVerticle.java</a></td><td>23</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N70164">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/auth/AdminAuthService.java</a></td><td>23</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69945">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/OriginPolicy.java</a></td><td>23</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65542">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/AutoDownloadVerticle.java</a></td><td>21</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67799">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/QbittorrentClient.java</a></td><td>20</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66343">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentStatisticsReporter.java</a></td><td>16</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69721">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/FileRepositoryImpl.java</a></td><td>15</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66544">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/ResourcePublishingService.java</a></td><td>14</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66126">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramConverter.java</a></td><td>14</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68905">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/MessyUtils.java</a></td><td>13</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66824">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/model/ResourcePublicationRequest.java</a></td><td>13</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67453">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeIdentityService.java</a></td><td>12</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69000">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/Transfer.java</a></td><td>12</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68611">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/Config.java</a></td><td>11</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67205">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeHeartbeatService.java</a></td><td>10</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66750">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentDownloadExecutor.java</a></td><td>10</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66646">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/V1TorrentService.java</a></td><td>10</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69578">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/TorrentRepositoryImpl.java</a></td><td>9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67967">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentConfiguration.java</a></td><td>9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67386">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentControlTask.java</a></td><td>9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67580">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentDownloadTask.java</a></td><td>9</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66226">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/AvgSpeed.java</a></td><td>8</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65743">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/maintains/ThumbnailMaintainVerticle.java</a></td><td>8</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68063">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/MessageFilter.java</a></td><td>8</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69247">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SettingProxyRecords.java</a></td><td>8</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67294">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentReconciler.java</a></td><td>8</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66286">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/HttpSeedCoordinatorClient.java</a></td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67152">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/InstallationIdentityService.java</a></td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67727">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeRuntimeConfiguration.java</a></td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67670">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeTaskPoller.java</a></td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66459">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TelegramBootstrapTask.java</a></td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68852">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TdApiHelp.java</a></td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68800">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramChats.java</a></td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65837">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramUpdateHandler.java</a></td><td>7</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66080">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramClient.java</a></td><td>6</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N70761">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TransferVerticle.java</a></td><td>6</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68692">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/FileRecordRetriever.java</a></td><td>5</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65696">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/maintains/AlbumCaptionMaintainVerticle.java</a></td><td>5</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68762">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/PreloadMessageVerticle.java</a></td><td>5</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N70121">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/auth/Argon2idPasswordHasher.java</a></td><td>5</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67541">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TelegramBootstrapExecutor.java</a></td><td>5</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68730">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/ManagedTelegramGateway.java</a></td><td>4</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69175">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/FileRecord.java</a></td><td>4</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69660">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/ShareSourceRepositoryImpl.java</a></td><td>4</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66512">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/PrivateTorrentService.java</a></td><td>4</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67354">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/ShareVerticle.java</a></td><td>4</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65812">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/FileRouteHandler.java</a></td><td>3</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69696">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/TorrentStatisticEventRepositoryImpl.java</a></td><td>3</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69912">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/SlidingWindowRateLimiter.java</a></td><td>3</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68034">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/SharePublicationPolicy.java</a></td><td>3</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67942">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentControlExecutor.java</a></td><td>3</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69086">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/Start.java</a></td><td>3</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N70736">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramGateway.java</a></td><td>3</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N68123">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/Maintain.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69863">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/TelegramRepositoryImpl.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69845">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/TorrentUploadSessionRepositoryImpl.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69111">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SettingRecord.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69225">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SettingTimeLimitedDownload.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69879">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/StatisticRecord.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69319">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/TelegramRecord.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66919">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/model/OpaqueSourceToken.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N66720">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeCredentialBundle.java</a></td><td>2</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65905">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/ApplicationLifecycle.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69897">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/AutomationsHolder.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65732">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/maintains/AdminMaintenanceCli.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65801">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/maintains/MaintainVerticle.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69649">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/NodeTaskRepositoryImpl.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69826">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/ShareRepositoryImpl.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69141">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SqlUtils.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69156">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/TorrentRecord.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N69369">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/TorrentRepository.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N70110">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/auth/SecurityTokenCodec.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67655">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/security/AesGcmSecretStore.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67283">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentViewStore.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N67780">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/UnifiedFileDownloadService.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N70809">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/ShareRuntime.java</a></td><td>1</td>
+                    </tr>
+                    <tr>
+                        <td><a href="#N65894">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramVerticles.java</a></td><td>1</td>
+                    </tr>
+                </table>
+                <p></p>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65905">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/ApplicationLifecycle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Throwable' is not allowed.</td><td>77</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65542">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/AutoDownloadVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 142).</td><td>90</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 16 (max allowed is 15).</td><td>207</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 2,048 (max allowed is 500).</td><td>207</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>241</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>250</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'uniqueKey' must be private and have accessor methods.</td><td>445</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'rule' must be private and have accessor methods.</td><td>447</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'telegramId' must be private and have accessor methods.</td><td>449</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'chatId' must be private and have accessor methods.</td><td>451</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'messageThreadId' must be private and have accessor methods.</td><td>453</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFileType' must be private and have accessor methods.</td><td>455</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFromMessageId' must be private and have accessor methods.</td><td>457</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFileType' must be private and have accessor methods.</td><td>475</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFromMessageId' must be private and have accessor methods.</td><td>477</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'isComplete' must be private and have accessor methods.</td><td>479</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'telegramId' must be private and have accessor methods.</td><td>489</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'threadChatId' must be private and have accessor methods.</td><td>491</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'messageThreadId' must be private and have accessor methods.</td><td>493</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFileType' must be private and have accessor methods.</td><td>495</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFromMessageId' must be private and have accessor methods.</td><td>497</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'isComplete' must be private and have accessor methods.</td><td>499</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69897">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/AutomationsHolder.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Class AutomationsHolder should be declared as final.</td><td>15</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66226">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/AvgSpeed.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>26</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60' is a magic number.</td><td>26</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'6' is a magic number.</td><td>30</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000L' is a magic number.</td><td>62</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000L' is a magic number.</td><td>90</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>123</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>124</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000L' is a magic number.</td><td>168</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68611">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/Config.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - java.util.logging.*.</td><td>29</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>32</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 17 (max allowed is 15).</td><td>112</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 7,680 (max allowed is 500).</td><td>112</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>130</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'600' is a magic number.</td><td>130</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'65535' is a magic number.</td><td>131</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>134</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>178</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5000000' is a magic number.</td><td>216</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>216</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65916">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/DataVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - io.vertx.core.*.</td><td>7</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - telegram.files.repository.*.</td><td>19</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'pool' must be private and have accessor methods.</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'fileRepository' must be private and have accessor methods.</td><td>42</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'telegramRepository' must be private and have accessor methods.</td><td>44</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'settingRepository' must be private and have accessor methods.</td><td>46</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'statisticRepository' must be private and have accessor methods.</td><td>48</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'shareRepository' must be private and have accessor methods.</td><td>50</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'seedNodeIdentityRepository' must be private and have accessor methods.</td><td>52</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'installationIdentityRepository' must be private and have accessor methods.</td><td>54</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'shareSourceRepository' must be private and have accessor methods.</td><td>56</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nodeTaskRepository' must be private and have accessor methods.</td><td>58</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'torrentRepository' must be private and have accessor methods.</td><td>60</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'torrentStatisticEventRepository' must be private and have accessor methods.</td><td>62</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'torrentUploadSessionRepository' must be private and have accessor methods.</td><td>64</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>121</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'8' is a magic number.</td><td>164</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60000' is a magic number.</td><td>166</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'300000' is a magic number.</td><td>167</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'300000' is a magic number.</td><td>168</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 152).</td><td>172</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>229</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>272</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68692">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/FileRecordRetriever.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - java.util.*.</td><td>11</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>14</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 142).</td><td>39</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'-10' is a magic number.</td><td>181</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'11' is a magic number.</td><td>182</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65812">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/FileRouteHandler.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>29</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>93</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 16 (max allowed is 15).</td><td>157</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68141">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/HttpVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>File length is 1,560 lines (max allowed is 800).</td><td>1</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - java.util.*.</td><td>56</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'8080' is a magic number.</td><td>137</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>143</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>143</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60' is a magic number.</td><td>144</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Method initRouter length is 124 lines (max allowed is 100).</td><td>157</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'204' is a magic number.</td><td>193</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>263</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>344</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'201' is a magic number.</td><td>405</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>440</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>466</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'204' is a magic number.</td><td>487</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'204' is a magic number.</td><td>497</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'204' is a magic number.</td><td>516</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10' is a magic number.</td><td>548</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>570</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>577</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'429' is a magic number.</td><td>595</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>603</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>606</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>607</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>615</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>711</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>716</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>720</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>726</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>742</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'30000' is a magic number.</td><td>855</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>873</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>881</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>890</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>910</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 142).</td><td>944</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 142).</td><td>945</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>977</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1069</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1137</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1145</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1154</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1155</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>1165</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1171</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>1178</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1185</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10000' is a magic number.</td><td>1190</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>1193</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1210</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>1230</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>1245</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1272</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1286</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1300</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1315</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1350</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1369</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1395</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1411</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1433</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1455</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1486</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1497</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1525</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1540</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>1550</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>1555</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68123">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/Maintain.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>13</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>71</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65732">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/maintains/AdminMaintenanceCli.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>55</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65696">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/maintains/AlbumCaptionMaintainVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 146).</td><td>68</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 183).</td><td>81</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>91</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 149).</td><td>105</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>121</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65801">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/maintains/MaintainVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>29</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65743">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/maintains/ThumbnailMaintainVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - telegram.files.*.</td><td>12</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5000' is a magic number.</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>79</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60' is a magic number.</td><td>95</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>95</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 144).</td><td>113</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 149).</td><td>135</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>155</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68730">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/ManagedTelegramGateway.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>63</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Throwable' is not allowed.</td><td>68</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>71</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>78</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68063">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/MessageFilter.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - cn.hutool.core.util.*.</td><td>9</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>27</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>52</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>65</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>78</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>91</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>141</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>151</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68905">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/MessyUtils.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>13</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>17</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>18</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>39</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>48</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>56</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>66</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>92</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>93</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>93</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>94</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>94</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>94</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68762">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/PreloadMessageVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 720 (max allowed is 500).</td><td>64</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>78</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>84</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 143).</td><td>92</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>126</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69175">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/FileRecord.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'ROW_MAPPER' must be private and have accessor methods.</td><td>155</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'PARAM_MAPPER' must be private and have accessor methods.</td><td>184</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 332).</td><td>218</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 285).</td><td>225</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69721">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/FileRepositoryImpl.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - java.util.*.</td><td>29</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 141).</td><td>47</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 150).</td><td>51</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 155).</td><td>55</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 150).</td><td>64</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 32 (max allowed is 15).</td><td>82</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 1,433,600 (max allowed is 500).</td><td>82</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Method getFiles length is 143 lines (max allowed is 100).</td><td>82</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'20' is a magic number.</td><td>98</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>157</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>158</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 143).</td><td>552</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 141).</td><td>592</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 141).</td><td>608</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 141).</td><td>655</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69649">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/NodeTaskRepositoryImpl.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>224</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69826">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/ShareRepositoryImpl.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'15' is a magic number.</td><td>31</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69660">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/ShareSourceRepositoryImpl.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>55</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>92</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'31' is a magic number.</td><td>239</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'33' is a magic number.</td><td>242</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69863">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/TelegramRepositoryImpl.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 156).</td><td>35</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 155).</td><td>48</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69578">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/TorrentRepositoryImpl.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10_000' is a magic number.</td><td>91</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>109</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'20' is a magic number.</td><td>123</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>123</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>182</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 16 (max allowed is 15).</td><td>231</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 5,184 (max allowed is 500).</td><td>231</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 26 (max allowed is 15).</td><td>335</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>344</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69696">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/TorrentStatisticEventRepositoryImpl.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>63</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>81</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 23 (max allowed is 15).</td><td>118</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69845">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/impl/TorrentUploadSessionRepositoryImpl.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - java.util.*.</td><td>13</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>173</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69388">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SettingAutoRecords.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'automations' must be private and have accessor methods.</td><td>15</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'telegramId' must be private and have accessor methods.</td><td>26</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'chatId' must be private and have accessor methods.</td><td>28</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'preload' must be private and have accessor methods.</td><td>30</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'download' must be private and have accessor methods.</td><td>32</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'transfer' must be private and have accessor methods.</td><td>34</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'state' must be private and have accessor methods.</td><td>36</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'enabled' must be private and have accessor methods.</td><td>62</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFromMessageId' must be private and have accessor methods.</td><td>64</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'enabled' must be private and have accessor methods.</td><td>73</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'rule' must be private and have accessor methods.</td><td>75</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFileType' must be private and have accessor methods.</td><td>77</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'nextFromMessageId' must be private and have accessor methods.</td><td>79</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'query' must be private and have accessor methods.</td><td>89</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'fileTypes' must be private and have accessor methods.</td><td>91</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'downloadHistory' must be private and have accessor methods.</td><td>93</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'downloadCommentFiles' must be private and have accessor methods.</td><td>95</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'filterExpr' must be private and have accessor methods.</td><td>97</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'enabled' must be private and have accessor methods.</td><td>101</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'rule' must be private and have accessor methods.</td><td>103</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'transferHistory' must be private and have accessor methods.</td><td>113</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'destination' must be private and have accessor methods.</td><td>115</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'transferPolicy' must be private and have accessor methods.</td><td>117</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'duplicationPolicy' must be private and have accessor methods.</td><td>119</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'useCaptionName' must be private and have accessor methods.</td><td>122</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'extra' must be private and have accessor methods.</td><td>124</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69247">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SettingProxyRecords.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'items' must be private and have accessor methods.</td><td>12</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'name' must be private and have accessor methods.</td><td>18</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'server' must be private and have accessor methods.</td><td>20</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'port' must be private and have accessor methods.</td><td>22</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'username' must be private and have accessor methods.</td><td>24</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'password' must be private and have accessor methods.</td><td>26</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'secret' must be private and have accessor methods.</td><td>28</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'type' must be private and have accessor methods.</td><td>33</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69111">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SettingRecord.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'ROW_MAPPER' must be private and have accessor methods.</td><td>28</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'PARAM_MAPPER' must be private and have accessor methods.</td><td>33</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69225">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SettingTimeLimitedDownload.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'startTime' must be private and have accessor methods.</td><td>4</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'endTime' must be private and have accessor methods.</td><td>5</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69141">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/SqlUtils.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>18</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69879">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/StatisticRecord.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'ROW_MAPPER' must be private and have accessor methods.</td><td>36</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'PARAM_MAPPER' must be private and have accessor methods.</td><td>43</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69319">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/TelegramRecord.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'ROW_MAPPER' must be private and have accessor methods.</td><td>31</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'PARAM_MAPPER' must be private and have accessor methods.</td><td>38</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69156">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/TorrentRecord.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 20).</td><td>40</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69369">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/repository/TorrentRepository.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 10).</td><td>26</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N70164">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/auth/AdminAuthService.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - io.vertx.sqlclient.*.</td><td>5</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - telegram.files.security.auth.AdminAuthModels.*.</td><td>17</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'15' is a magic number.</td><td>47</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'12' is a magic number.</td><td>48</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'7' is a magic number.</td><td>49</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>78</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>112</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>306</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>335</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>338</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>401</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>439</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'409' is a magic number.</td><td>468</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>504</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>512</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'409' is a magic number.</td><td>539</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>562</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'24' is a magic number.</td><td>563</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>724</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'512' is a magic number.</td><td>750</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'512' is a magic number.</td><td>750</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>754</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>758</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N70121">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/auth/Argon2idPasswordHasher.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Unused import - java.util.Arrays.</td><td>9</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'8_192' is a magic number.</td><td>63</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>70</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'12' is a magic number.</td><td>91</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'256' is a magic number.</td><td>91</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N70110">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/auth/SecurityTokenCodec.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>18</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69945">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/OriginPolicy.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'127' is a magic number.</td><td>65</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10' is a magic number.</td><td>73</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'172' is a magic number.</td><td>74</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>74</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'31' is a magic number.</td><td>74</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'192' is a magic number.</td><td>75</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'168' is a magic number.</td><td>75</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'169' is a magic number.</td><td>76</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'254' is a magic number.</td><td>76</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>81</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>84</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>87</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>92</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0xff' is a magic number.</td><td>113</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0xff' is a magic number.</td><td>114</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0xfe' is a magic number.</td><td>115</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0xfc' is a magic number.</td><td>115</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0xfe' is a magic number.</td><td>116</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0xc0' is a magic number.</td><td>116</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0x80' is a magic number.</td><td>116</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 16 (max allowed is 15).</td><td>122</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'80' is a magic number.</td><td>142</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'443' is a magic number.</td><td>143</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69912">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/security/SlidingWindowRateLimiter.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10_000' is a magic number.</td><td>39</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'999' is a magic number.</td><td>60</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>60</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66286">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/HttpSeedCoordinatorClient.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'200' is a magic number.</td><td>56</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'200' is a magic number.</td><td>84</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 20 (max allowed is 15).</td><td>88</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 5,520 (max allowed is 500).</td><td>88</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>145</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'200' is a magic number.</td><td>153</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'300' is a magic number.</td><td>153</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67152">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/InstallationIdentityService.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>60</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>77</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>97</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>116</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>148</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>153</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>170</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66919">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/model/OpaqueSourceToken.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'22' is a magic number.</td><td>89</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>89</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66824">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/model/ResourcePublicationRequest.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>48</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>63</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4096' is a magic number.</td><td>65</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>93</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>97</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>136</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'64' is a magic number.</td><td>146</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>165</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'64' is a magic number.</td><td>168</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>214</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'127' is a magic number.</td><td>214</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>226</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'127' is a magic number.</td><td>226</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66720">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeCredentialBundle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>23</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>24</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67205">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeHeartbeatService.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60' is a magic number.</td><td>69</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 11).</td><td>101</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 14).</td><td>124</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>198</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'30' is a magic number.</td><td>199</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'30' is a magic number.</td><td>207</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'20' is a magic number.</td><td>295</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0.8' is a magic number.</td><td>305</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0.4' is a magic number.</td><td>305</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>385</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67453">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeIdentityService.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>187</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60' is a magic number.</td><td>191</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>231</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>246</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>279</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>470</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>470</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'127' is a magic number.</td><td>470</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>523</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60' is a magic number.</td><td>524</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60' is a magic number.</td><td>561</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>591</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67727">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeRuntimeConfiguration.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>13</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>16</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'600' is a magic number.</td><td>16</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3_600' is a magic number.</td><td>19</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>22</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3_600' is a magic number.</td><td>22</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>25</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67670">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/NodeTaskPoller.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 10).</td><td>65</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 11).</td><td>82</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>146</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>157</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>202</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'8' is a magic number.</td><td>288</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>410</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66512">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/PrivateTorrentService.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 9).</td><td>55</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 10).</td><td>72</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>162</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>209</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67799">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/QbittorrentClient.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Unused import - java.time.Duration.</td><td>13</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'409' is a magic number.</td><td>71</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>84</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>122</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>128</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 147).</td><td>146</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>199</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'401' is a magic number.</td><td>242</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'403' is a magic number.</td><td>242</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'429' is a magic number.</td><td>249</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>249</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'200' is a magic number.</td><td>255</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'300' is a magic number.</td><td>255</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'429' is a magic number.</td><td>258</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>258</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'200' is a magic number.</td><td>279</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'300' is a magic number.</td><td>280</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>414</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>415</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>416</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66544">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/ResourcePublishingService.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100_000' is a magic number.</td><td>213</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>214</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10' is a magic number.</td><td>214</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>231</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'408' is a magic number.</td><td>453</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'429' is a magic number.</td><td>453</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>454</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'300' is a magic number.</td><td>464</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>464</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10' is a magic number.</td><td>475</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>508</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>546</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>547</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>549</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67655">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/security/AesGcmSecretStore.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>30</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66941">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/ShareConfiguration.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'64' is a magic number.</td><td>30</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>34</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'20' is a magic number.</td><td>37</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'30' is a magic number.</td><td>74</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>75</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 19 (max allowed is 15).</td><td>80</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'443' is a magic number.</td><td>88</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'65535' is a magic number.</td><td>94</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 33 (max allowed is 15).</td><td>111</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 9,180 (max allowed is 500).</td><td>111</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>130</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10' is a magic number.</td><td>136</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'127' is a magic number.</td><td>136</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'224' is a magic number.</td><td>136</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>137</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'64' is a magic number.</td><td>137</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'127' is a magic number.</td><td>137</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'169' is a magic number.</td><td>138</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'254' is a magic number.</td><td>138</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'172' is a magic number.</td><td>139</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>139</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'31' is a magic number.</td><td>139</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'192' is a magic number.</td><td>140</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'168' is a magic number.</td><td>140</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'198' is a magic number.</td><td>141</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'18' is a magic number.</td><td>141</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'19' is a magic number.</td><td>141</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>157</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'127' is a magic number.</td><td>161</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68034">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/SharePublicationPolicy.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'50L' is a magic number.</td><td>57</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>57</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1024' is a magic number.</td><td>57</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67354">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/ShareVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>138</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>142</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'500' is a magic number.</td><td>234</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'400' is a magic number.</td><td>238</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67541">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TelegramBootstrapExecutor.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60' is a magic number.</td><td>81</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'85' is a magic number.</td><td>86</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>92</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>155</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>176</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66459">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TelegramBootstrapTask.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>35</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>36</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'2048' is a magic number.</td><td>37</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>38</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>39</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'512' is a magic number.</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>41</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67967">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentConfiguration.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 29 (max allowed is 15).</td><td>34</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 77,280 (max allowed is 500).</td><td>34</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'5' is a magic number.</td><td>55</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'7' is a magic number.</td><td>59</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'250' is a magic number.</td><td>62</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'30' is a magic number.</td><td>63</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'30' is a magic number.</td><td>83</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'86400' is a magic number.</td><td>84</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>85</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67942">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentControlExecutor.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10_000' is a magic number.</td><td>171</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>262</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>264</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67386">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentControlTask.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>33</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>34</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'2048' is a magic number.</td><td>35</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>36</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>37</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>61</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>63</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>68</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>89</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66750">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentDownloadExecutor.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 9).</td><td>42</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 10).</td><td>60</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'RuntimeException' is not allowed.</td><td>93</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'96' is a magic number.</td><td>140</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>159</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>173</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'95' is a magic number.</td><td>201</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'95' is a magic number.</td><td>201</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'95' is a magic number.</td><td>230</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'95' is a magic number.</td><td>230</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67580">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentDownloadTask.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 17 (max allowed is 15).</td><td>37</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 542 (max allowed is 500).</td><td>37</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>38</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>39</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'2048' is a magic number.</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>41</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'128' is a magic number.</td><td>42</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3_000_000' is a magic number.</td><td>43</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>44</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67294">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentReconciler.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 9).</td><td>144</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>159</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>166</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>166</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>176</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>177</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>178</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>179</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66343">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentStatisticsReporter.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Unused import - java.util.List.</td><td>20</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>More than 8 parameters (found 9).</td><td>68</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>90</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>98</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>123</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>130</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'15' is a magic number.</td><td>156</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 25 (max allowed is 15).</td><td>160</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'300_000' is a magic number.</td><td>174</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1_000' is a magic number.</td><td>174</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'256L' is a magic number.</td><td>185</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>211</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>289</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>290</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>290</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>292</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67283">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/TorrentViewStore.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 592 (max allowed is 500).</td><td>52</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N67780">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/UnifiedFileDownloadService.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>127</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66646">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/share/V1TorrentService.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 22 (max allowed is 15).</td><td>57</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 124,416 (max allowed is 500).</td><td>57</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>63</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'20' is a magic number.</td><td>106</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'2048' is a magic number.</td><td>159</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'20' is a magic number.</td><td>176</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'255' is a magic number.</td><td>241</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'16' is a magic number.</td><td>395</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'9' is a magic number.</td><td>452</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'0xff' is a magic number.</td><td>487</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N70809">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/ShareRuntime.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 143).</td><td>247</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69086">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/Start.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>12</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'30' is a magic number.</td><td>23</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Throwable' is not allowed.</td><td>38</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68852">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TdApiHelp.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - java.util.*.</td><td>17</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>19</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>166</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>172</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>198</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'message' must be private and have accessor methods.</td><td>219</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'content' must be private and have accessor methods.</td><td>221</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N68800">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramChats.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>63</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>69</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>84</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'404' is a magic number.</td><td>90</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>switch without "default" clause.</td><td>102</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 184).</td><td>163</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Definition of 'equals()' without corresponding definition of 'hashCode()'.</td><td>229</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66080">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramClient.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'27' is a magic number.</td><td>29</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Throwable' is not allowed.</td><td>69</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>113</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Throwable' is not allowed.</td><td>116</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Empty catch block.</td><td>116</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Class LogMessageHandler should be declared as final.</td><td>120</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N66126">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramConverter.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - java.util.*.</td><td>24</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>27</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 142).</td><td>93</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 24 (max allowed is 15).</td><td>146</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 2,097,152 (max allowed is 500).</td><td>146</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>181</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>201</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>238</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>238</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 159).</td><td>247</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>249</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>249</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 864 (max allowed is 500).</td><td>279</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>309</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N70736">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramGateway.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>41</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'else' construct must use '{}'s.</td><td>42</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65837">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramUpdateHandler.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>30</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>34</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>38</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Fall through from previous branch of the switch statement.</td><td>40</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>44</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Fall through from previous branch of the switch statement.</td><td>51</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Fall through from previous branch of the switch statement.</td><td>60</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N70337">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>File length is 1,494 lines (max allowed is 800).</td><td>1</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - telegram.files.repository.*.</td><td>24</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Using the '.*' form of import should be avoided - java.util.*.</td><td>29</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'client' must be private and have accessor methods.</td><td>37</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'authorized' must be private and have accessor methods.</td><td>45</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'lastAuthorizationState' must be private and have accessor methods.</td><td>47</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'rootPath' must be private and have accessor methods.</td><td>49</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'telegramRecord' must be private and have accessor methods.</td><td>57</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>114</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>141</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>185</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>190</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>212</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>225</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>316</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'20' is a magic number.</td><td>334</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'100' is a magic number.</td><td>354</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>457</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>516</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>545</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>616</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>651</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 142).</td><td>684</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'32' is a magic number.</td><td>684</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'3' is a magic number.</td><td>793</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'4' is a magic number.</td><td>794</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 149).</td><td>799</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>814</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'10' is a magic number.</td><td>910</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>932</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 143).</td><td>953</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 152).</td><td>957</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1032</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>1056</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>1065</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1101</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1107</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1126</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'60_000L' is a magic number.</td><td>1127</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1134</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1154</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1156</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'30000' is a magic number.</td><td>1186</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 159).</td><td>1212</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 144).</td><td>1223</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 179).</td><td>1227</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 145).</td><td>1234</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Method onAuthorizationStateUpdated length is 110 lines (max allowed is 100).</td><td>1259</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1300</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 164).</td><td>1328</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1335</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1356</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1372</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 163).</td><td>1407</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>1422</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'if' construct must use '{}'s.</td><td>1433</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'else' construct must use '{}'s.</td><td>1434</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>1436</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N65894">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TelegramVerticles.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Utility classes should not have a public or default constructor.</td><td>21</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N69000">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/Transfer.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'destination' must be private and have accessor methods.</td><td>31</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'transferPolicy' must be private and have accessor methods.</td><td>33</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'duplicationPolicy' must be private and have accessor methods.</td><td>35</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'transferHistory' must be private and have accessor methods.</td><td>37</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'useCaptionName' must be private and have accessor methods.</td><td>39</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'extra' must be private and have accessor methods.</td><td>41</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'transferStatusUpdated' must be private and have accessor methods.</td><td>43</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 143).</td><td>118</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 148).</td><td>128</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>131</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'path' must be private and have accessor methods.</td><td>351</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Variable 'reason' must be private and have accessor methods.</td><td>355</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <div class="file-violation">
+                    <h3>
+                        <a class="link" name="N70761">/home/eduardo/telegram-files/.claude/worktrees/automated-tests-c8bb5e/api/src/main/java/telegram/files/TransferVerticle.java</a>
+                    </h3>
+                    <table class="violationlist" width="95%">
+                        <tr>
+                            <th>Severity</th><th>Description</th><th>Line Number</th>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>'1000' is a magic number.</td><td>71</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Cyclomatic Complexity is 17 (max allowed is 15).</td><td>82</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>NPath Complexity is 729 (max allowed is 500).</td><td>82</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 144).</td><td>90</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Line is longer than 140 characters (found 142).</td><td>102</td>
+                        </tr>
+                        <tr>
+                            <td>warning</td><td>Catching 'Exception' is not allowed.</td><td>237</td>
+                        </tr>
+                    </table>
+                    <p></p>
+                    <a href="#top">Back to top</a>
+                    <p></p>
+                </div>
+                <p></p>
+            </p>
+        </div>
+        <hr align="left" width="95%" size="1">
+        <p>
+            Generated by <a href="https://gradle.org">Gradle 9.8.2</a> with <a href="https://checkstyle.sourceforge.io/">Checkstyle 14.4.0</a>.
+        </p>
+    </body>
+</html>

@@ -1,0 +1,1 @@
+<FindBugsFilter><Match><Package name="~org\.drinkless\..*"/></Match></FindBugsFilter>

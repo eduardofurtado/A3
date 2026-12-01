@@ -1,0 +1,172 @@
+<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Inspeção e Plano de Evolução</title><style>@page{size:A4;margin:15mm 14mm}*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;color:#111;background:#fff;margin:0;font-size:10pt;line-height:1.4}
+main{max-width:182mm;margin:0 auto;padding:16px}
+header{border-bottom:2px solid #111;padding-bottom:8px;margin-bottom:6px}
+.eyebrow{margin:0;font-size:9pt;color:#555;letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:18pt;margin:2px 0 4px}.meta{margin:0;color:#444;font-size:9pt}
+h2{font-size:14pt;margin:20px 0 6px;break-after:avoid}h3{font-size:11.5pt;margin:16px 0 6px;break-after:avoid}
+h4{font-size:10.5pt;margin:0 0 4px}
+table{width:100%;border-collapse:collapse;margin:0 0 6px}tr{break-inside:avoid}
+th,td{border:1px solid #9a9a9a;padding:4px 6px;text-align:left;vertical-align:top}
+th{background:#e9e9e9}.r{text-align:right;white-space:nowrap}
+.dense td,.dense th{font-size:8.5pt;padding:3px 5px}
+td code{word-break:break-all}
+code{font-family:Consolas,'Courier New',monospace;font-size:.9em}
+pre{background:#f4f4f4;border:1px solid #ccc;padding:6px 8px;font-size:7.6pt;line-height:1.35;margin:0;white-space:pre-wrap;word-break:break-word}
+.ref{border:1px solid #bbb;padding:8px;margin:0 0 10px;break-inside:avoid}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lbl{margin:0 0 2px;font-size:8.5pt;font-weight:bold;text-transform:uppercase;color:#444}
+.tech{margin:0 0 6px;font-size:9pt}.note{font-size:8.8pt;color:#333;margin:6px 0 0}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+@media print{main{padding:0;max-width:none}.break{break-before:page}}</style></head><body><main><header><p class="eyebrow">Telegram Files · v0.4.1 · Checkpoint 3</p><h1>Inspeção Estática e Plano de Evolução</h1>
+<p class="meta">Seções 5 e 8 · Análise executada em 26/11/2026 sobre o código-fonte do repositório</p></header><h2>5. Relatório de Inspeção (SonarLint / Checkstyle / SpotBugs / Semgrep)</h2><h3>5.1. Ferramentas e escopo</h3><table class=''><thead><tr><th>Ferramenta</th><th>Versão</th><th>Escopo analisado</th><th>Configuração</th></tr></thead><tbody><tr><td>Checkstyle</td><td>14.4.0</td><td>Backend Java (<code>api/src/main</code>, 135 arquivos)</td><td>Regras de correção, design e métricas: MagicNumber, CyclomaticComplexity (máx. 15), NPathComplexity, NestedIfDepth (máx. 3), MethodLength, NeedBraces, etc.</td></tr><tr><td>SpotBugs</td><td>4.10.5</td><td>Bytecode do backend Java</td><td>Esforço máximo, confiança média ou alta; código gerado da TDLib excluído</td></tr><tr><td>Semgrep</td><td>1.186.0</td><td>Backend, frontend (<code>web/src</code>), Dockerfile, docker-compose e GitHub Actions</td><td>Regras <code>p/default</code> + <code>p/secrets</code></td></tr><tr><td>Lizard</td><td>1.26.1</td><td>Backend e frontend</td><td>Complexidade ciclomática por função (validação cruzada)</td></tr><tr><td>SonarLint</td><td>—</td><td>—</td><td>Plugin de IDE, sem execução por linha de comando: deve ser rodado no VS Code/IntelliJ pela equipe e anexado como print</td></tr></tbody></table><p class='note'>A biblioteca gerada <code>org.drinkless.tdlib</code> (TdApi.java, ~100 mil linhas) foi excluída das análises por não ser código do projeto. Os relatórios brutos (XML/HTML/JSON) estão em <code>relatorio-testes/inspecao/antes</code> e <code>…/depois</code>.</p><h3>5.2. Resultado geral (antes das correções)</h3><table class=''><thead><tr><th>Ferramenta</th><th class=r>Achados</th><th>Mais graves</th><th>Principais categorias</th></tr></thead><tbody><tr><td>Checkstyle</td><td class=r>683</td><td>17 métodos com complexidade &gt; 15</td><td>Números mágicos (369), visibilidade de campos (89), chaves ausentes (67), linhas longas (42), catch genérico (33)</td></tr><tr><td>SpotBugs</td><td class=r>136</td><td>13 de prioridade alta</td><td>Código malicioso/exposição (49), más práticas (45), estilo (28), concorrência (6), correção (2), segurança (1)</td></tr><tr><td>Semgrep</td><td class=r>40</td><td>2 de severidade ERROR</td><td>GitHub Actions com tag mutável (27), cookies (8), Dockerfile sem USER (2), HTML perigoso no React (2), MD5 (1)</td></tr></tbody></table><h3>5.3. Achados relevantes e classificação</h3><p>Cada achado de maior risco foi conferido no código. Ferramentas estáticas geram falsos positivos, então a classificação abaixo separa defeitos reais de alertas que não se aplicam.</p><table class='dense'><thead><tr><th>ID</th><th>Achado</th><th>Ferramenta</th><th>Local</th><th>Classificação</th></tr></thead><tbody><tr><td>TF-1</td><td>XSS armazenado na legenda do arquivo (tooltip)</td><td>Semgrep (react-dangerouslysetinnerhtml)</td><td><code>web/src/components/file-extra.tsx:82</code></td><td>Defeito real</td></tr><tr><td>TF-2</td><td>Senhas padrão do banco no docker-compose</td><td>Revisão manual (Semgrep p/secrets não detecta)</td><td><code>docker-compose.yaml:89,108,111,117</code></td><td>Defeito real</td></tr><tr><td>TF-3</td><td>NullPointerException ao remover arquivo só com uniqueId</td><td>SpotBugs (NP_NULL_PARAM_DEREF)</td><td><code>TelegramVerticle.removeFile / HttpVerticle:1319,1387</code></td><td>Defeito real</td></tr><tr><td>TF-4</td><td>HTML de resposta de erro injetado na notificação</td><td>Semgrep (react-dangerouslysetinnerhtml)</td><td><code>web/src/components/swr-provider.tsx:24</code></td><td>Defeito real</td></tr><tr><td>TF-5</td><td>Incremento não atômico em campo volatile</td><td>SpotBugs (VO_VOLATILE_INCREMENT)</td><td><code>maintains/ThumbnailMaintainVerticle.java:70</code></td><td>Defeito real</td></tr><tr><td>TF-6</td><td>Mapeadores estáticos públicos e mutáveis</td><td>SpotBugs (MS_SHOULD_BE_FINAL) ×8</td><td><code>FileRecord, SettingRecord, StatisticRecord, TelegramRecord</code></td><td>Defeito real</td></tr><tr><td>TF-7</td><td>Complexidade ciclomática 33 em isPrivateHost</td><td>Checkstyle / Lizard</td><td><code>share/ShareConfiguration.java:111</code></td><td>Melhoria</td></tr><tr><td>TF-8</td><td>getFiles com complexidade 32 e sem testes</td><td>Lizard / Checkstyle</td><td><code>repository/impl/FileRepositoryImpl.java:83</code></td><td>Melhoria</td></tr><tr><td>TF-9</td><td>Aninhamento de 4 níveis no tratamento de atualização de arquivo</td><td>Checkstyle (NestedIfDepth)</td><td><code>TelegramVerticle.java:1406</code></td><td>Melhoria</td></tr><tr><td>TF-10</td><td>Códigos HTTP escritos como números mágicos</td><td>Checkstyle (MagicNumber)</td><td><code>HttpVerticle.java, AdminAuthService.java (59 ocorrências)</code></td><td>Melhoria</td></tr><tr><td>TF-11</td><td>Imagem Docker executa como root por padrão</td><td>Semgrep (missing-user)</td><td><code>Dockerfile:49-50</code></td><td>Defeito real</td></tr><tr><td>TF-12</td><td>GitHub Actions referenciadas por tag mutável</td><td>Semgrep (github-actions-mutable-action-tag) ×27</td><td><code>.github/workflows/*.yml</code></td><td>Melhoria</td></tr><tr><td>TF-13</td><td>Representação interna exposta em records</td><td>SpotBugs (EI_EXPOSE_REP/REP2) ×24</td><td><code>vários records do módulo share</code></td><td>Melhoria</td></tr><tr><td>TF-14</td><td>Números mágicos e chaves ausentes restantes</td><td>Checkstyle (MagicNumber 290, NeedBraces 67)</td><td><code>vários arquivos</code></td><td>Melhoria</td></tr><tr><td>TF-15</td><td>Cookies sem HttpOnly/Secure</td><td>Semgrep (cookie-missing-httponly/secure) ×8</td><td><code>HttpVerticle.java:617-650</code></td><td>Falso positivo</td></tr><tr><td>TF-16</td><td>Quebra de linha em format string</td><td>SpotBugs (VA_FORMAT_STRING_USES_NEWLINE) ×21</td><td><code>SQL em text blocks</code></td><td>Falso positivo</td></tr><tr><td>TF-17</td><td>Uso de MD5</td><td>Semgrep (use-of-md5)</td><td><code>MessyUtils.java:28</code></td><td>Risco aceito</td></tr><tr><td>TF-18</td><td>Campos long não atômicos no heartbeat</td><td>SpotBugs (AT_NONATOMIC_64BIT_PRIMITIVE) ×2</td><td><code>share/NodeHeartbeatService.java</code></td><td>Risco aceito</td></tr></tbody></table><h3>5.4. Conclusão da inspeção</h3>
+<p>A inspeção encontrou <b>7 defeitos reais</b> (6 já corrigidos) que os testes funcionais não pegaram, entre eles um <b>XSS armazenado</b>: uma legenda maliciosa postada num canal monitorado executaria JavaScript no painel do administrador. Também apareceram senhas padrão de banco no <code>docker-compose.yaml</code> e uma <b>NullPointerException</b> na remoção de arquivos. Os demais achados são, na maioria, de manutenibilidade (números mágicos, complexidade) ou falsos positivos documentados. Isso confirma a decisão da seção 7: a aprovação funcional sozinha não bastava para liberar o release.</p><h2 class='break'>8. Plano de Evolução</h2><h3>8.1. Bug Tracking</h3><p>Os achados viraram 18 tickets, com chave, prioridade e status. O arquivo <code>relatorio-testes/jira-tickets.csv</code> importa todos no Jira (<i>Configurações do sistema → Importação externa → CSV</i>); depois é só tirar os prints do board. Situação atual: <b>10 corrigidos</b>, <b>4 no backlog</b> e <b>4 encerrados</b> como falso positivo ou risco aceito.</p><table class='dense'><thead><tr><th>ID</th><th>Ticket</th><th>Tipo</th><th>Prioridade</th><th>Status</th></tr></thead><tbody><tr><td>TF-1</td><td>XSS armazenado na legenda do arquivo (tooltip)</td><td>Bug</td><td>Highest</td><td>Corrigido</td></tr><tr><td>TF-2</td><td>Senhas padrão do banco no docker-compose</td><td>Bug</td><td>High</td><td>Corrigido</td></tr><tr><td>TF-3</td><td>NullPointerException ao remover arquivo só com uniqueId</td><td>Bug</td><td>High</td><td>Corrigido</td></tr><tr><td>TF-4</td><td>HTML de resposta de erro injetado na notificação</td><td>Bug</td><td>High</td><td>Corrigido</td></tr><tr><td>TF-5</td><td>Incremento não atômico em campo volatile</td><td>Bug</td><td>Medium</td><td>Corrigido</td></tr><tr><td>TF-6</td><td>Mapeadores estáticos públicos e mutáveis</td><td>Bug</td><td>Medium</td><td>Corrigido</td></tr><tr><td>TF-7</td><td>Complexidade ciclomática 33 em isPrivateHost</td><td>Tarefa</td><td>Medium</td><td>Corrigido</td></tr><tr><td>TF-8</td><td>getFiles com complexidade 32 e sem testes</td><td>Tarefa</td><td>Medium</td><td>Corrigido</td></tr><tr><td>TF-9</td><td>Aninhamento de 4 níveis no tratamento de atualização de arquivo</td><td>Tarefa</td><td>Low</td><td>Corrigido</td></tr><tr><td>TF-10</td><td>Códigos HTTP escritos como números mágicos</td><td>Tarefa</td><td>Low</td><td>Corrigido</td></tr><tr><td>TF-11</td><td>Imagem Docker executa como root por padrão</td><td>Bug</td><td>Medium</td><td>Backlog</td></tr><tr><td>TF-12</td><td>GitHub Actions referenciadas por tag mutável</td><td>Tarefa</td><td>Low</td><td>Backlog</td></tr><tr><td>TF-13</td><td>Representação interna exposta em records</td><td>Tarefa</td><td>Low</td><td>Backlog</td></tr><tr><td>TF-14</td><td>Números mágicos e chaves ausentes restantes</td><td>Tarefa</td><td>Lowest</td><td>Backlog</td></tr><tr><td>TF-15</td><td>Cookies sem HttpOnly/Secure</td><td>Bug</td><td>Lowest</td><td>Encerrado: falso positivo</td></tr><tr><td>TF-16</td><td>Quebra de linha em format string</td><td>Bug</td><td>Lowest</td><td>Encerrado: falso positivo</td></tr><tr><td>TF-17</td><td>Uso de MD5</td><td>Bug</td><td>Lowest</td><td>Encerrado: risco aceito</td></tr><tr><td>TF-18</td><td>Campos long não atômicos no heartbeat</td><td>Bug</td><td>Lowest</td><td>Encerrado: risco aceito</td></tr></tbody></table><h3>8.2. Defect Triage</h3><p>Critério: <b>risco</b> (chance de exploração ou falha), <b>impacto</b> (dano ao usuário ou aos dados) e <b>custo</b> (esforço de correção). Risco e impacto altos com custo baixo foram corrigidos primeiro; custo alto e risco baixo foram para o backlog com justificativa.</p><table class='dense'><thead><tr><th>ID</th><th>Risco</th><th>Impacto</th><th>Custo</th><th>Decisão</th><th>Justificativa</th></tr></thead><tbody><tr><td>TF-1</td><td>Alto</td><td>Alto</td><td>Baixo</td><td><b>Corrigir já</b></td><td>Qualquer pessoa que poste num canal monitorado pode executar JavaScript no painel do administrador. Correção de poucas linhas.</td></tr><tr><td>TF-2</td><td>Alto</td><td>Alto</td><td>Baixo</td><td><b>Corrigir já</b></td><td>Postgres/MySQL subiriam com senha conhecida (postgres/password) se DB_PASSWORD não fosse definido.</td></tr><tr><td>TF-3</td><td>Médio</td><td>Alto</td><td>Baixo</td><td><b>Corrigir já</b></td><td>A API aceita a requisição, mas responde erro 500; remoção em lote também falha.</td></tr><tr><td>TF-4</td><td>Médio</td><td>Médio</td><td>Baixo</td><td><b>Corrigir já</b></td><td>Páginas de erro de proxy eram renderizadas como HTML dentro do app.</td></tr><tr><td>TF-5</td><td>Baixo</td><td>Baixo</td><td>Baixo</td><td><b>Corrigir já</b></td><td>count++ em volatile pode perder incrementos; AtomicInteger resolve sem custo.</td></tr><tr><td>TF-6</td><td>Médio</td><td>Médio</td><td>Baixo</td><td><b>Corrigir já</b></td><td>Qualquer classe poderia trocar o mapeador de linhas do banco. Basta torná-los final.</td></tr><tr><td>TF-7</td><td>Médio</td><td>Médio</td><td>Médio</td><td><b>Refatorar com testes</b></td><td>Função de proteção contra SSRF difícil de revisar; 46 testes de caracterização criados antes.</td></tr><tr><td>TF-8</td><td>Médio</td><td>Alto</td><td>Médio</td><td><b>Refatorar com testes</b></td><td>Consulta central da lista de arquivos; 16 testes de caracterização criados antes de mexer.</td></tr><tr><td>TF-9</td><td>Baixo</td><td>Baixo</td><td>Baixo</td><td><b>Refatorar</b></td><td>Cláusulas de guarda + extração de método; comportamento idêntico.</td></tr><tr><td>TF-10</td><td>Baixo</td><td>Baixo</td><td>Baixo</td><td><b>Refatorar</b></td><td>Constantes nomeadas (HttpStatus) tornam as respostas legíveis.</td></tr><tr><td>TF-11</td><td>Médio</td><td>Médio</td><td>Alto</td><td><b>Adiar</b></td><td>Mitigado por PUID/PGID no entrypoint; mudar exige migrar permissões dos volumes dos usuários.</td></tr><tr><td>TF-12</td><td>Baixo</td><td>Médio</td><td>Médio</td><td><b>Adiar</b></td><td>Risco de cadeia de suprimentos; fixar por SHA exige manutenção (Dependabot).</td></tr><tr><td>TF-13</td><td>Baixo</td><td>Baixo</td><td>Médio</td><td><b>Backlog</b></td><td>Records imutáveis por convenção; cópias defensivas custariam desempenho.</td></tr><tr><td>TF-14</td><td>Baixo</td><td>Baixo</td><td>Alto</td><td><b>Backlog</b></td><td>Volume alto e baixo risco; tratar gradualmente ao tocar em cada arquivo.</td></tr><tr><td>TF-15</td><td>—</td><td>—</td><td>—</td><td><b>Falso positivo</b></td><td>Cookie de sessão já é HttpOnly; o de CSRF precisa ser legível pelo JS (double-submit); Secure é configurável.</td></tr><tr><td>TF-16</td><td>—</td><td>—</td><td>—</td><td><b>Falso positivo</b></td><td>São blocos de SQL; a quebra de linha é espaço em branco do SQL.</td></tr><tr><td>TF-17</td><td>Baixo</td><td>Baixo</td><td>—</td><td><b>Risco aceito</b></td><td>Usado só para detectar arquivos duplicados, não para segurança.</td></tr><tr><td>TF-18</td><td>Baixo</td><td>Baixo</td><td>—</td><td><b>Risco aceito</b></td><td>Acessados apenas na thread do event loop do Vert.x.</td></tr></tbody></table><h3>8.3. Refatoração: código antes e depois</h3><p>Antes de refatorar código sem testes, foram escritos <b>testes de caracterização</b>, que fixam o comportamento atual. Assim a refatoração só passa se o resultado continuar idêntico: 46 casos para <code>isPrivateHost</code> e 16 para <code>getFiles</code>, todos verdes antes e depois.</p><div class='ref'><h4>TF-7 · ShareConfiguration.isPrivateHost (complexidade 33 → 3)</h4><p class='tech'><b>Técnicas:</b> Extract Method, Replace Magic Number with Symbolic Constant, Replace Conditional with Table (tabela de faixas de IP)</p>
+<div class='grid'><div><p class='lbl'>Antes</p><pre><code>static boolean isPrivateHost(String rawHost) {
+  String host = rawHost.toLowerCase(Locale.ROOT);
+  if (host.startsWith(&quot;[&quot;) &amp;&amp; host.endsWith(&quot;]&quot;)) {
+    host = host.substring(1, host.length() - 1);
+  }
+  if (host.equals(&quot;localhost&quot;) || host.endsWith(&quot;.localhost&quot;)
+      || host.endsWith(&quot;.local&quot;) || host.endsWith(&quot;.internal&quot;)) {
+    return true;
+  }
+  if (host.contains(&quot;:&quot;)) {
+    return host.equals(&quot;::&quot;) || host.equals(&quot;::1&quot;)
+        || host.startsWith(&quot;fc&quot;) || host.startsWith(&quot;fd&quot;)
+        || host.matches(&quot;^fe[89ab].*&quot;) || host.startsWith(&quot;::ffff:&quot;);
+  }
+  /* ... valida IPv4 ... */
+  int first = Integer.parseInt(parts[0]);
+  int second = Integer.parseInt(parts[1]);
+  return first == 0 || first == 10 || first == 127 || first &gt;= 224
+      || (first == 100 &amp;&amp; second &gt;= 64 &amp;&amp; second &lt;= 127)
+      || (first == 169 &amp;&amp; second == 254)
+      || (first == 172 &amp;&amp; second &gt;= 16 &amp;&amp; second &lt;= 31)
+      || (first == 192 &amp;&amp; (second == 0 || second == 168))
+      || (first == 198 &amp;&amp; (second == 18 || second == 19));
+}</code></pre></div><div><p class='lbl'>Depois</p><pre><code>static boolean isPrivateHost(String rawHost) {
+  String host = stripIpv6Brackets(rawHost.toLowerCase(Locale.ROOT));
+  if (isLocalHostName(host)) {
+    return true;
+  }
+  if (host.contains(&quot;:&quot;)) {
+    return isPrivateIpv6(host);
+  }
+  return isPrivateIpv4(host);
+}
+
+private static final List&lt;Ipv4Range&gt; RESERVED_IPV4_RANGES = List.of(
+  Ipv4Range.wholeBlock(0),      // 0.0.0.0/8 &quot;this network&quot;
+  Ipv4Range.wholeBlock(10),     // 10.0.0.0/8 privada
+  Ipv4Range.wholeBlock(127),    // 127.0.0.0/8 loopback
+  new Ipv4Range(100, 64, 127),  // 100.64.0.0/10 CGNAT
+  new Ipv4Range(169, 254, 254), // 169.254.0.0/16 link-local
+  new Ipv4Range(172, 16, 31),   // 172.16.0.0/12 privada
+  new Ipv4Range(192, 0, 0),     // 192.0.0.0/16
+  new Ipv4Range(192, 168, 168), // 192.168.0.0/16 privada
+  new Ipv4Range(198, 18, 19));  // 198.18.0.0/15 benchmark</code></pre></div></div><p class='note'>Cada faixa reservada agora tem nome e comentário com o bloco CIDR, o que facilita auditar essa proteção contra SSRF.</p></div><div class='ref'><h4>TF-8 · FileRepositoryImpl.getFiles (complexidade 32 → 3; método de 140 linhas → 54)</h4><p class='tech'><b>Técnicas:</b> Extract Method, Extract Class (FileQuery), Introduce Parameter Object, Guard Clauses</p>
+<div class='grid'><div><p class='lbl'>Antes</p><pre><code>String whereClause = &quot;type != &#x27;thumbnail&#x27;&quot;;
+Map&lt;String, Object&gt; params = new HashMap&lt;&gt;();
+if (chatId != 0) {
+  whereClause += &quot; AND chat_id = #{chatId}&quot;;
+  params.put(&quot;chatId&quot;, chatId);
+}
+if (StrUtil.isNotBlank(search)) { /* ... */ }
+if (StrUtil.isNotBlank(type) &amp;&amp; !Objects.equals(type, &quot;all&quot;)) {
+  if (Objects.equals(type, &quot;media&quot;)) { /* ... */ } else { /* ... */ }
+}
+if (CollUtil.isNotEmpty(tags)) {
+  for (String tag : tags) { /* ... */ }
+}
+if (StrUtil.isNotBlank(dateType) &amp;&amp; StrUtil.isNotBlank(dateRange)) {
+  String[] dates = dateRange.split(&quot;,&quot;);
+  if (dates.length == 2) { /* 20 linhas */ }
+}
+/* ... tamanho, ordenação e cursor: mais 50 linhas de if ... */</code></pre></div><div><p class='lbl'>Depois</p><pre><code>FileQuery query = new FileQuery(
+    Convert.toInt(filter.get(&quot;limit&quot;), FileQuery.DEFAULT_PAGE_SIZE));
+query.andIf(chatId != 0, &quot;chat_id = #{chatId}&quot;, &quot;chatId&quot;, chatId);
+query.andIf(StrUtil.isNotBlank(search),
+    &quot;(file_name LIKE #{search} OR caption LIKE #{search})&quot;,
+    &quot;search&quot;, &quot;%%&quot; + search + &quot;%%&quot;);
+FileQuery.appendTypeFilter(query, filter.get(&quot;type&quot;));
+/* status de download e de transferência ... */
+FileQuery.appendTagFilter(query, StrUtil.split(filter.get(&quot;tags&quot;), &quot;,&quot;));
+FileQuery.appendDateFilter(query, filter.get(&quot;dateType&quot;),
+                                  filter.get(&quot;dateRange&quot;));
+FileQuery.appendSizeFilter(query, filter.get(&quot;sizeRange&quot;),
+                                  filter.get(&quot;sizeUnit&quot;));
+boolean customSort = FileQuery.isSupportedSort(sort, order);
+String orderBy = FileQuery.resolveOrderBy(query, sort, order, customSort);</code></pre></div></div><p class='note'>Cada filtro virou um método pequeno na nova classe <code>FileQuery</code>, e o método principal agora se lê como uma lista de filtros. O SQL gerado é idêntico, garantido pelos 16 testes de caracterização.</p></div><div class='ref'><h4>TF-3 · Remoção de arquivo só com uniqueId (NullPointerException)</h4><p class='tech'><b>Técnicas:</b> Correção de defeito + teste de regressão</p>
+<div class='grid'><div><p class='lbl'>Antes</p><pre><code>public Future&lt;Void&gt; removeFile(Integer fileId, String uniqueId) {
+  return client.execute(new TdApi.GetFile(fileId)) // fileId == null -&gt; NPE
+      .otherwise((TdApi.File) null)
+      ...</code></pre></div><div><p class='lbl'>Depois</p><pre><code>public Future&lt;Void&gt; removeFile(Integer fileId, String uniqueId) {
+  // A API aceita só uniqueId; GetFile exige id primitivo.
+  Future&lt;TdApi.File&gt; tdFile = fileId == null
+      ? Future.succeededFuture(null)
+      : client.execute(new TdApi.GetFile(fileId))
+              .otherwise((TdApi.File) null);
+  return tdFile
+      ...</code></pre></div></div><p class='note'>Novo teste <code>TelegramVerticleRemoveFileTest</code> reproduz a requisição que antes gerava erro 500.</p></div><div class='ref'><h4>TF-1 · XSS armazenado na legenda (frontend)</h4><p class='tech'><b>Técnicas:</b> Correção de segurança: saída como texto em vez de HTML</p>
+<div class='grid'><div><p class='lbl'>Antes</p><pre><code>&lt;p className=&quot;... text-wrap rounded p-2&quot;
+   dangerouslySetInnerHTML={{
+     __html: file.caption.replaceAll(&quot;\n&quot;, &quot;&lt;br /&gt;&quot;),
+   }}
+&gt;&lt;/p&gt;</code></pre></div><div><p class='lbl'>Depois</p><pre><code>{/* Legendas vêm do Telegram (não confiáveis):
+    renderizar como texto, nunca como HTML. */}
+&lt;p className=&quot;... whitespace-pre-wrap text-wrap rounded p-2&quot;&gt;
+  {file.caption}
+&lt;/p&gt;</code></pre></div></div><p class='note'>O React escapa o texto automaticamente, e <code>whitespace-pre-wrap</code> mantém as quebras de linha que antes eram convertidas em <code>&lt;br&gt;</code>.</p></div><div class='ref'><h4>TF-9 · Aninhamento de 4 níveis → 2 (TelegramVerticle)</h4><p class='tech'><b>Técnicas:</b> Guard Clauses (retorno antecipado), Extract Method</p>
+<div class='grid'><div><p class='lbl'>Antes</p><pre><code>.onSuccess(fileRecord -&gt; {
+  DownloadStatus downloadStatus = getDownloadStatus(file);
+  if (fileRecord != null) {
+    if (completed &amp;&amp; transferred) { return; }
+    if (downloadStatus == null) {
+      if (file.local != null &amp;&amp; file.local.isDownloadingCompleted) {
+        downloadStatus = DownloadStatus.completed;
+      } else {
+        downloadStatus = DownloadStatus.idle;
+      }
+    }
+    updateDownloadStatus(..., downloadStatus, ...);
+  }
+});</code></pre></div><div><p class='lbl'>Depois</p><pre><code>.onSuccess(fileRecord -&gt; {
+  if (fileRecord == null) {
+    return;
+  }
+  if (completed &amp;&amp; transferred) {
+    return;
+  }
+  updateDownloadStatus(..., resolveDownloadStatus(file), ...);
+});
+
+private DownloadStatus resolveDownloadStatus(TdApi.File file) {
+  DownloadStatus status = TdApiHelp.getDownloadStatus(file);
+  if (status != null) return status;
+  if (file.local != null &amp;&amp; file.local.isDownloadingCompleted) {
+    return DownloadStatus.completed;
+  }
+  return DownloadStatus.idle;
+}</code></pre></div></div><p class='note'>O método extraído ganhou nome e documentação explicando por que a TDLib pode não informar o status.</p></div><div class='ref'><h4>TF-10 e TF-2 · Números mágicos e senhas hardcoded</h4><p class='tech'><b>Técnicas:</b> Replace Magic Number with Symbolic Constant; remoção de credenciais padrão (fail closed)</p>
+<div class='grid'><div><p class='lbl'>Antes</p><pre><code>respondJson(ctx, 400, &quot;REQUEST_BODY_INVALID&quot;, ...);
+rejectWebSocket(handshake, 403, &quot;WebSocket origin ...&quot;);
+
+# docker-compose.yaml
+POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-password}
+MYSQL_PASSWORD: ${DB_PASSWORD:-password}
+test: [..., &quot;-p${DB_PASSWORD:-password}&quot;]</code></pre></div><div><p class='lbl'>Depois</p><pre><code>respondJson(ctx, HttpStatus.BAD_REQUEST, &quot;REQUEST_BODY_INVALID&quot;, ...);
+rejectWebSocket(handshake, HttpStatus.FORBIDDEN, &quot;WebSocket origin ...&quot;);
+
+# docker-compose.yaml (sem senha padrão: o banco não sobe sem DB_PASSWORD)
+POSTGRES_PASSWORD: ${DB_PASSWORD:-}
+MYSQL_ROOT_PASSWORD: ${DB_PASSWORD:-}
+MYSQL_PASSWORD: ${DB_PASSWORD:-}
+test: [&quot;CMD-SHELL&quot;,
+  &quot;MYSQL_PWD=\&quot;$$MYSQL_PASSWORD\&quot; mysqladmin ping ...&quot;]</code></pre></div></div><p class='note'>59 códigos HTTP viraram constantes da nova classe <code>HttpStatus</code>. No healthcheck do MySQL, a senha também saiu da linha de comando, onde ficava visível na lista de processos.</p></div><h3>8.4. Comparação antes/depois</h3><table class=''><thead><tr><th>Métrica</th><th class=r>Antes</th><th class=r>Depois</th><th>Melhoria</th></tr></thead><tbody><tr><td>Problemas (Checkstyle)</td><td class=r>683</td><td class=r>587</td><td>−96 (−14,1%)</td></tr><tr><td>Problemas (SpotBugs)</td><td class=r>136</td><td class=r>125</td><td>−11 (−8,1%)</td></tr><tr><td>&nbsp;&nbsp;↳ SpotBugs de prioridade alta</td><td class=r>13</td><td class=r>5</td><td>−8 (−61,5%)</td></tr><tr><td>Problemas (Semgrep)</td><td class=r>40</td><td class=r>38</td><td>−2 (−5,0%); XSS: 2 → 0</td></tr><tr><td>Complexidade ciclomática (máx.)</td><td class=r>33</td><td class=r>29</td><td>−4 (−12,1%)</td></tr><tr><td>Profundidade de aninhamento (máx.)</td><td class=r>4</td><td class=r>3</td><td>−1 (−25,0%)</td></tr><tr><td>Senhas hardcoded</td><td class=r>4</td><td class=r>0</td><td>−4 (−100%)</td></tr><tr><td>Constantes mágicas</td><td class=r>369</td><td class=r>290</td><td>−79 (−21,4%)</td></tr><tr><td>Testes automatizados (backend + frontend)</td><td class=r>210 + 47</td><td class=r>273 + 51</td><td>+67 testes</td></tr><tr><td>Cobertura de linhas (JaCoCo)</td><td class=r>39,5%</td><td class=r>40,9%</td><td>+1,4 p.p.</td></tr></tbody></table><p class='note'><b>Como foi medido:</b> as mesmas ferramentas, versões e regras foram executadas antes e depois. Complexidade ciclomática e aninhamento vêm do Checkstyle com limite 0, que informa o valor exato de cada método; o Lizard confirmou o máximo de 33. Profundidade de aninhamento = maior número de <code>if</code> aninhados num método. Senhas hardcoded = credenciais fixas no código e na configuração versionada: 0 no código Java/TS (confirmado pelo Semgrep <code>p/secrets</code>) e 4 no <code>docker-compose.yaml</code>. Constantes mágicas = regra <code>MagicNumber</code> do Checkstyle, ignorando −1, 0, 1 e 2.</p>
+<p class='note'><b>O que ficou para depois:</b> os 2 achados ERROR restantes do Semgrep são o TF-11 (imagem Docker como root), adiado porque exige migrar permissões dos volumes existentes. Os demais estão no backlog com justificativa na triagem (8.2).</p><h3>8.5. Como reproduzir</h3><pre><code>cd api
+./gradlew test jacocoTestReport            # 273 testes do backend
+cd ../web &amp;&amp; npm run check                 # lint + tipos + 51 testes do frontend
+# Checkstyle/SpotBugs: script de inicialização do Gradle (relatorio-testes/inspecao/README.md)
+docker run --rm -v "$PWD:/src" -w /src semgrep/semgrep \
+  semgrep scan --config p/default --config p/secrets api/src web/src</code></pre></main></body></html>

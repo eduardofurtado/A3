@@ -1,0 +1,27 @@
+initscript {
+    repositories { gradlePluginPortal() }
+    dependencies { classpath 'com.github.spotbugs.snom:spotbugs-gradle-plugin:6.5.13' }
+}
+allprojects {
+  plugins.withId('java') {
+    apply plugin: 'checkstyle'
+    apply plugin: com.github.spotbugs.snom.SpotBugsPlugin
+    checkstyle {
+        toolVersion = '14.4.0'
+        configFile = file(project.findProperty('csConfig') ?: '../relatorio-testes/inspecao/config/checkstyle.xml')
+        ignoreFailures = true
+        maxWarnings = Integer.MAX_VALUE
+    }
+    spotbugs {
+        toolVersion = '4.10.5'
+        ignoreFailures = true
+        effort = com.github.spotbugs.snom.Effort.valueOf('MAX')
+        reportLevel = com.github.spotbugs.snom.Confidence.valueOf('MEDIUM')
+        excludeFilter = file('../relatorio-testes/inspecao/config/spotbugs-exclude.xml')
+    }
+    tasks.withType(com.github.spotbugs.snom.SpotBugsTask).configureEach {
+        reports { xml.required = true; html.required = true }
+        jvmArgs = ['-Xmx3g']
+    }
+  }
+}

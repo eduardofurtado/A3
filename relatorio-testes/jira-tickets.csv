@@ -1,0 +1,181 @@
+Summary,Issue Type,Priority,Status,Labels,Description
+[TF-1] XSS armazenado na legenda do arquivo (tooltip),Bug,Highest,Done,seguranca,"Ferramenta: Semgrep (react-dangerouslysetinnerhtml)
+Local: web/src/components/file-extra.tsx:82
+
+Triagem
+- Risco: Alto
+- Impacto: Alto
+- Custo: Baixo
+- Decisão: Corrigir já
+
+Qualquer pessoa que poste num canal monitorado pode executar JavaScript no painel do administrador. Correção de poucas linhas."
+[TF-2] Senhas padrão do banco no docker-compose,Bug,High,Done,seguranca,"Ferramenta: Revisão manual (Semgrep p/secrets não detecta)
+Local: docker-compose.yaml:89,108,111,117
+
+Triagem
+- Risco: Alto
+- Impacto: Alto
+- Custo: Baixo
+- Decisão: Corrigir já
+
+Postgres/MySQL subiriam com senha conhecida (postgres/password) se DB_PASSWORD não fosse definido."
+[TF-3] NullPointerException ao remover arquivo só com uniqueId,Bug,High,Done,correcao,"Ferramenta: SpotBugs (NP_NULL_PARAM_DEREF)
+Local: TelegramVerticle.removeFile / HttpVerticle:1319,1387
+
+Triagem
+- Risco: Médio
+- Impacto: Alto
+- Custo: Baixo
+- Decisão: Corrigir já
+
+A API aceita a requisição, mas responde erro 500; remoção em lote também falha."
+[TF-4] HTML de resposta de erro injetado na notificação,Bug,High,Done,seguranca,"Ferramenta: Semgrep (react-dangerouslysetinnerhtml)
+Local: web/src/components/swr-provider.tsx:24
+
+Triagem
+- Risco: Médio
+- Impacto: Médio
+- Custo: Baixo
+- Decisão: Corrigir já
+
+Páginas de erro de proxy eram renderizadas como HTML dentro do app."
+[TF-5] Incremento não atômico em campo volatile,Bug,Medium,Done,concorrencia,"Ferramenta: SpotBugs (VO_VOLATILE_INCREMENT)
+Local: maintains/ThumbnailMaintainVerticle.java:70
+
+Triagem
+- Risco: Baixo
+- Impacto: Baixo
+- Custo: Baixo
+- Decisão: Corrigir já
+
+count++ em volatile pode perder incrementos; AtomicInteger resolve sem custo."
+[TF-6] Mapeadores estáticos públicos e mutáveis,Bug,Medium,Done,seguranca,"Ferramenta: SpotBugs (MS_SHOULD_BE_FINAL) ×8
+Local: FileRecord, SettingRecord, StatisticRecord, TelegramRecord
+
+Triagem
+- Risco: Médio
+- Impacto: Médio
+- Custo: Baixo
+- Decisão: Corrigir já
+
+Qualquer classe poderia trocar o mapeador de linhas do banco. Basta torná-los final."
+[TF-7] Complexidade ciclomática 33 em isPrivateHost,Task,Medium,Done,refatoracao,"Ferramenta: Checkstyle / Lizard
+Local: share/ShareConfiguration.java:111
+
+Triagem
+- Risco: Médio
+- Impacto: Médio
+- Custo: Médio
+- Decisão: Refatorar com testes
+
+Função de proteção contra SSRF difícil de revisar; 46 testes de caracterização criados antes."
+[TF-8] getFiles com complexidade 32 e sem testes,Task,Medium,Done,refatoracao,"Ferramenta: Lizard / Checkstyle
+Local: repository/impl/FileRepositoryImpl.java:83
+
+Triagem
+- Risco: Médio
+- Impacto: Alto
+- Custo: Médio
+- Decisão: Refatorar com testes
+
+Consulta central da lista de arquivos; 16 testes de caracterização criados antes de mexer."
+[TF-9] Aninhamento de 4 níveis no tratamento de atualização de arquivo,Task,Low,Done,refatoracao,"Ferramenta: Checkstyle (NestedIfDepth)
+Local: TelegramVerticle.java:1406
+
+Triagem
+- Risco: Baixo
+- Impacto: Baixo
+- Custo: Baixo
+- Decisão: Refatorar
+
+Cláusulas de guarda + extração de método; comportamento idêntico."
+[TF-10] Códigos HTTP escritos como números mágicos,Task,Low,Done,refatoracao,"Ferramenta: Checkstyle (MagicNumber)
+Local: HttpVerticle.java, AdminAuthService.java (59 ocorrências)
+
+Triagem
+- Risco: Baixo
+- Impacto: Baixo
+- Custo: Baixo
+- Decisão: Refatorar
+
+Constantes nomeadas (HttpStatus) tornam as respostas legíveis."
+[TF-11] Imagem Docker executa como root por padrão,Bug,Medium,To Do,seguranca,"Ferramenta: Semgrep (missing-user)
+Local: Dockerfile:49-50
+
+Triagem
+- Risco: Médio
+- Impacto: Médio
+- Custo: Alto
+- Decisão: Adiar
+
+Mitigado por PUID/PGID no entrypoint; mudar exige migrar permissões dos volumes dos usuários."
+[TF-12] GitHub Actions referenciadas por tag mutável,Task,Low,To Do,seguranca,"Ferramenta: Semgrep (github-actions-mutable-action-tag) ×27
+Local: .github/workflows/*.yml
+
+Triagem
+- Risco: Baixo
+- Impacto: Médio
+- Custo: Médio
+- Decisão: Adiar
+
+Risco de cadeia de suprimentos; fixar por SHA exige manutenção (Dependabot)."
+[TF-13] Representação interna exposta em records,Task,Low,To Do,qualidade,"Ferramenta: SpotBugs (EI_EXPOSE_REP/REP2) ×24
+Local: vários records do módulo share
+
+Triagem
+- Risco: Baixo
+- Impacto: Baixo
+- Custo: Médio
+- Decisão: Backlog
+
+Records imutáveis por convenção; cópias defensivas custariam desempenho."
+[TF-14] Números mágicos e chaves ausentes restantes,Task,Lowest,To Do,qualidade,"Ferramenta: Checkstyle (MagicNumber 290, NeedBraces 67)
+Local: vários arquivos
+
+Triagem
+- Risco: Baixo
+- Impacto: Baixo
+- Custo: Alto
+- Decisão: Backlog
+
+Volume alto e baixo risco; tratar gradualmente ao tocar em cada arquivo."
+[TF-15] Cookies sem HttpOnly/Secure,Bug,Lowest,Done,falso-positivo,"Ferramenta: Semgrep (cookie-missing-httponly/secure) ×8
+Local: HttpVerticle.java:617-650
+
+Triagem
+- Risco: —
+- Impacto: —
+- Custo: —
+- Decisão: Falso positivo
+
+Cookie de sessão já é HttpOnly; o de CSRF precisa ser legível pelo JS (double-submit); Secure é configurável."
+[TF-16] Quebra de linha em format string,Bug,Lowest,Done,falso-positivo,"Ferramenta: SpotBugs (VA_FORMAT_STRING_USES_NEWLINE) ×21
+Local: SQL em text blocks
+
+Triagem
+- Risco: —
+- Impacto: —
+- Custo: —
+- Decisão: Falso positivo
+
+São blocos de SQL; a quebra de linha é espaço em branco do SQL."
+[TF-17] Uso de MD5,Bug,Lowest,Done,risco-aceito,"Ferramenta: Semgrep (use-of-md5)
+Local: MessyUtils.java:28
+
+Triagem
+- Risco: Baixo
+- Impacto: Baixo
+- Custo: —
+- Decisão: Risco aceito
+
+Usado só para detectar arquivos duplicados, não para segurança."
+[TF-18] Campos long não atômicos no heartbeat,Bug,Lowest,Done,risco-aceito,"Ferramenta: SpotBugs (AT_NONATOMIC_64BIT_PRIMITIVE) ×2
+Local: share/NodeHeartbeatService.java
+
+Triagem
+- Risco: Baixo
+- Impacto: Baixo
+- Custo: —
+- Decisão: Risco aceito
+
+Acessados apenas na thread do event loop do Vert.x."
